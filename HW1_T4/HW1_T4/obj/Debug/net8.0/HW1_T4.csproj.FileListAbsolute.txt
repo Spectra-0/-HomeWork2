@@ -1,0 +1,14 @@
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\bin\Debug\net8.0\HW1_T4.exe
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\bin\Debug\net8.0\HW1_T4.deps.json
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\bin\Debug\net8.0\HW1_T4.runtimeconfig.json
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\bin\Debug\net8.0\HW1_T4.dll
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\bin\Debug\net8.0\HW1_T4.pdb
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\obj\Debug\net8.0\HW1_T4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\obj\Debug\net8.0\HW1_T4.AssemblyInfoInputs.cache
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\obj\Debug\net8.0\HW1_T4.AssemblyInfo.cs
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\obj\Debug\net8.0\HW1_T4.csproj.CoreCompileInputs.cache
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\obj\Debug\net8.0\HW1_T4.dll
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\obj\Debug\net8.0\refint\HW1_T4.dll
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\obj\Debug\net8.0\HW1_T4.pdb
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\obj\Debug\net8.0\HW1_T4.genruntimeconfig.cache
+C:\Users\123456789\source\repos\HW1_T4\HW1_T4\obj\Debug\net8.0\ref\HW1_T4.dll
